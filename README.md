@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LanzaTech is a carbon recycling company (Nasdaq LNZA) that uses gas fermentation to convert waste carbon into fuels and chemicals. Its technology retrofits an industrial site such as a steel mill, a ferroalloy plant or a landfill with a bioreactor in which proprietary bacteria consume carbon-rich off-gases and produce ethanol and other intermediates, marketed as CarbonSmart products and used by brands including Unilever, Coty and Zara. The company operates commercial plants in China, India and Belgium, is building the LanzaTech Porsgrunn CCUS project in Norway with Eramet, and works with LanzaJet on sustainable aviation fuel. LanzaTech publishes no developer program, but lanzatech.com runs on WordPress and exposes a fully public, unauthenticated WordPress REST API whose custom content types (news, employee, board-member, download, testimonial) model the company itself.
+LanzaTech is a carbon‑recycling company that transforms waste carbon streams from heavy‑industry sites into fuels, chemicals and sustainable aviation fuel using proprietary gas‑fermentation bacteria. The technology retrofits steel mills, ferro‑alloy plants, landfills and other facilities with bioreactors that convert off‑gases into ethanol and other intermediates, marketed under the CarbonSmart brand. Operating commercial plants in China, India and Belgium, LanzaTech is expanding with the Porsgrunn CCUS project in Norway alongside Eramet and collaborates with LanzaJet on SAF production. While no public developer program exists, the company’s website lanzatech.com runs on WordPress and offers a fully public, unauthenticated WordPress REST API exposing custom content types such as news, employees, board members, downloads and testimonials.
 
 **Areas:** Company · Carbon Capture · Climate Tech · Sustainability · Synthetic Biology · Energy · Chemicals · Sustainable Aviation Fuel · Manufacturing · Content
 
@@ -90,51 +90,33 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Lanzatech Agentic Access](https://apis.io/agentic-access/lanzatech/lanzatech-agentic-access/)
+- [LanzaTech Agentic Access](https://apis.io/agentic-access/lanzatech/lanzatech-agentic-access/)
 
-#### Collections (36)
+#### JSON-LD (1)
 
-Postman and Open Collection request collections.
+Linked-data contexts for the provider's vocabulary.
 
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-block-directory-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-block-patterns-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-block-renderer-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-block-types-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-blocks-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-board-member-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-categories-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-comments-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-download-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-employee-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-global-styles-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-jet-engine-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-media-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-menu-items-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-menu-locations-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-menus-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-navigation-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-news-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-pages-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-pattern-directory-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-plugins-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-posts-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-search-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-settings-api/)
-- [Moved to /providers/lanzatech/](https://apis.io/collections/lanzatech/open-lanzatech-sidebars-api/)
-- …and 11 more published on APIs.io
+- [Lanzatech Context](https://apis.io/jsonld/lanzatech/lanzatech-context/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Lanzatech Wordpress Overlay](https://apis.io/overlays/lanzatech/lanzatech-wordpress-overlay/)
+- [LanzaTech Wordpress Certification Overlay](https://apis.io/overlays/lanzatech/lanzatech-wordpress-certification-overlay/)
+- [LanzaTech Wordpress Overlay](https://apis.io/overlays/lanzatech/lanzatech-wordpress-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LanzaTech API Rules](https://apis.io/rules/lanzatech/lanzatech-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Lanzatech Authentication](https://apis.io/security/lanzatech/lanzatech-authentication/)
-- [Lanzatech Domain Security](https://apis.io/security/lanzatech/lanzatech-domain-security/)
+- [LanzaTech Authentication](https://apis.io/security/lanzatech/lanzatech-authentication/)
+- [LanzaTech Domain Security](https://apis.io/security/lanzatech/lanzatech-domain-security/)
 
 ## Where to find this API
 
@@ -149,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 1.7 |
+| Contract quality | 2.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 30.4 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
-**Agent readiness 5.9** — agent-aware
+**Agent readiness 5.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.5** — Energy & Utilities
+**Regulatory alignment 15.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lanzatech/](https://apis.io/providers/lanzatech/).
 
