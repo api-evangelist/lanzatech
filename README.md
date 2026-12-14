@@ -118,6 +118,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [LanzaTech Authentication](https://apis.io/security/lanzatech/lanzatech-authentication/)
 - [LanzaTech Domain Security](https://apis.io/security/lanzatech/lanzatech-domain-security/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [LanzaTech Rate Limits](https://apis.io/rate-limits/lanzatech/lanzatech-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
